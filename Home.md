@@ -13,25 +13,25 @@
 * Training file is data label for training model: https://dataturks.com/projects/abhishek.narayanan/Entity%20Recognition%20in%20Resumes/export
 
 * Property File for training model: create property file "Custom-ner.prop" with the below content:
-	trainFile = training-data.col
-	serializeTo = ner-model.ser.gz
-	map = word=0,answer=1
+* * * trainFile = training-data.col
+* * * 	serializeTo = ner-model.ser.gz
+* * * 	map = word=0,answer=1
 
-	useClassFeature=true
-	useWord=true
-	useNGrams=true
-	noMidNGrams=true
-	maxNGramLeng=6
-	usePrev=true
-	useNext=true
-	useSequences=true
-	usePrevSequences=true
-	maxLeft=1
-	useTypeSeqs=true
-	useTypeSeqs2=true
-	useTypeySequences=true
-	wordShape=chris2useLC
-	useDisjunctive=true
+* * * 	useClassFeature=true
+* * * 	useWord=true
+* * * 	useNGrams=true
+* * * 	noMidNGrams=true
+* * * 	maxNGramLeng=6
+* * * 	usePrev=true
+* * * 	useNext=true
+* * * 	useSequences=true
+* * * 	usePrevSequences=true
+* * * 	maxLeft=1
+* * * 	useTypeSeqs=true
+* * * 	useTypeSeqs2=true
+* * * 	useTypeySequences=true
+* * * 	wordShape=chris2useLC
+* * * 	useDisjunctive=true
 	
 * Command order for create model from training file: 
 	+ java -mx600m -cp stanford-ner.jar edu.stanford.nlp.ie.crf.CRFClassifier -prop "property file"
