@@ -13,6 +13,7 @@
 * Training file is data label for training model: https://dataturks.com/projects/abhishek.narayanan/Entity%20Recognition%20in%20Resumes/export
 
 * Property File for training model: create property file "Custom-ner.prop" with the below content:
+
 `trainFile = training-data.col`
 
 `serializeTo = ner-model.ser.gz`
