@@ -40,3 +40,8 @@
 * Source code can be download from git: https://github.com/kms-tam-le/recruitassistant-ai.git.
 The web application gives an api for upload CV file and trained model to classify the name of skill(base on the training data the model had been trained before). 
 You need to create the model with training data and use this model for run this web application.
+
+# Java application for demo classifier: 
+* Download Stanford NER application: https://nlp.stanford.edu/software/CRF-NER.html#Download
+* Create an trained model like approach 2 or 1.
+* Run stanford-ner0-3.9.2.jar and choose classifier -> upload trained model
