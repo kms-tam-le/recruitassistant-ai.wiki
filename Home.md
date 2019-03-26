@@ -35,3 +35,8 @@
 	
 * Command order for create model from training file: 
 	+ java -mx600m -cp stanford-ner.jar edu.stanford.nlp.ie.crf.CRFClassifier -prop "property file"
+
+# Classify CV:
+* Source code can be download from git: https://github.com/kms-tam-le/recruitassistant-ai.git.
+The web application gives an api for upload CV file and trained model to classify the name of skill(base on the training data the model had been trained before). 
+You need to create the model with training data and use this model for run this web application.
