@@ -16,7 +16,6 @@
 >       trainFile = training-data.col
 >   	serializeTo = ner-model.ser.gz
 >  	map = word=0,answer=1
-
 >  	useClassFeature=true
 >   	useWord=true
 >  	useNGrams=true
